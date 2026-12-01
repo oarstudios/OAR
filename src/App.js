@@ -30,7 +30,7 @@
       }, []);
 
       const handleWhatsAppClick = () => {
-        const phoneNumber = '8976616411';
+        const phoneNumber = '+918976616411';
         const message = 'Hello, I would like to know more about your services.';
         const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
         window.open(url, '_blank', 'noopener,noreferrer');
@@ -52,11 +52,11 @@
           )}
           {!loading && (
             <div className="mbcMain" data-zoom>
-              <div className="mbcInner" data-zoom>
+              {/* <div className="mbcInner" data-zoom>
                 <div className="mbc" onClick={handleWhatsAppClick}>
                   MESSAGE US
                 </div>
-              </div>
+              </div> */}
             </div>
           )}
 

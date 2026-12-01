@@ -4,7 +4,7 @@ import location from "../../../Images/pin.png";
 
 function FooterMain() {
   const handleWhatsAppClick = () => {
-    const phoneNumber = '8976616411'; // Replace with the target phone number
+    const phoneNumber = '+918976616411'; // Replace with the target phone number
     const message = 'Hello, I would like to know more about your services.'; // Customize the message
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
