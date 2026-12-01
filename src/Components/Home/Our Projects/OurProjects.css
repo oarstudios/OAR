@@ -24,6 +24,12 @@
     aspect-ratio: 2 / 2;
 }
 
+.op .ictc-logo {
+    object-fit: contain;
+    padding: 8%;
+    background: #edeae4;
+}
+
 
 .op .slick-slide{
     /* border: 1px solid white; */

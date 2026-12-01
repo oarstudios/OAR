@@ -4,7 +4,7 @@ import location from "../../../Images/pin.png";
 
 function FooterMain() {
   const handleWhatsAppClick = () => {
-    const phoneNumber = '9987336411'; // Replace with the target phone number
+    const phoneNumber = '8976616411'; // Replace with the target phone number
     const message = 'Hello, I would like to know more about your services.'; // Customize the message
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
@@ -62,7 +62,7 @@ function FooterMain() {
               <i className="fab fa-whatsapp"></i>
             </a>
           </div>
-          <div className="footer-main-copyright">© OAR IT STUDIOS 2024</div>
+          <div className="footer-main-copyright">© OAR IT STUDIOS 2027</div>
         </div>
       </div>
     </footer>

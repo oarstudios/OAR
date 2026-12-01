@@ -38,6 +38,39 @@ html {
   /* border: 1px solid white; */
 }
 
+.floating-whatsapp{
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background-color: #25d366;
+  color: #fff;
+  font-size: 36px;
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+}
+
+.floating-whatsapp svg{
+  background-color: transparent;
+}
+
+.floating-whatsapp:hover{
+  background-color: #1ebe5d;
+}
+
+.floating-whatsapp:focus-visible{
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
 .mbcMain{
   position: fixed;
   height: 100vh;
@@ -172,6 +205,14 @@ input[type="checkbox"]:checked::before {
 }
 
 @media (max-width: 426px) {
+  .floating-whatsapp{
+    right: 16px;
+    bottom: 16px;
+    width: 54px;
+    height: 54px;
+    font-size: 32px;
+  }
+
   .mbcMain{
     justify-content: center;
     bottom: 0;
@@ -183,6 +224,5 @@ input[type="checkbox"]:checked::before {
     bottom: 0;
   }
 }
-
 
 

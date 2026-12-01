@@ -13,6 +13,7 @@ import nomadLogoDark from '../../../Images/9.png';
 import pubaLogoDark from '../../../Images/10.png';
 import didwaniaLogoDark from '../../../Images/11.png';
 import holaYogLogoDark from '../../../Images/12.png';
+import ictconcoLogo from '../../../Images/ICTC_Logo.png';
 import { useNavigate } from "react-router-dom";
 
 const OurProjects = () => {
@@ -60,9 +61,15 @@ const OurProjects = () => {
     { id: "3", light: nomadLogo, dark: nomadLogoDark },
     { id: "4", light: pubaLogo, dark: pubaLogoDark },
     { id: "5", light: holaYogLogo, dark: holaYogLogoDark },
+    { id: "6", light: ictconcoLogo, dark: ictconcoLogo, url: "https://ictconco.org/" },
   ];
 
   const handleNavigate = (id) => {
+    const project = images.find((image) => image.id === id);
+    if (project?.url) {
+      window.open(project.url, "_blank", "noopener,noreferrer");
+      return;
+    }
     window.location.href = `/our-works/${id}`;
   };
 
@@ -84,12 +91,12 @@ const OurProjects = () => {
             <img
               src={image.dark}
               alt={`Slide ${image.id}`}
-              className="opImg dark"
+              className={`opImg dark ${image.id === "6" ? "ictc-logo" : ""}`}
             />
             <img
               src={image.light}
               alt={`Slide ${image.id}`}
-              className="opImg light"
+              className={`opImg light ${image.id === "6" ? "ictc-logo" : ""}`}
             />
             <div className="view">
               <button>VIEW</button>
@@ -109,12 +116,12 @@ const OurProjects = () => {
             <img
               src={image.dark}
               alt={`Slide ${image.id}`}
-              className="opImg dark"
+              className={`opImg dark ${image.id === "6" ? "ictc-logo" : ""}`}
             />
             <img
               src={image.light}
               alt={`Slide ${image.id}`}
-              className="opImg light"
+              className={`opImg light ${image.id === "6" ? "ictc-logo" : ""}`}
             />
             <div className="view">
               <button>VIEW</button>

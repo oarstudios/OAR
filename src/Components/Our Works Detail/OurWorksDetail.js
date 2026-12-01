@@ -38,6 +38,13 @@ const worksData = [
     category: "Logo DESIGN",
     imgSrc: require("../../Images/HolaYog Video.png"),
   },
+  {
+    id: "6",
+    title: "Indian Cancer Treatment Centre Website",
+    name: "ICTC",
+    category: "WEB DEVELOPMENT",
+    imgSrc: require("../../Images/ICTC_Logo.png"),
+  },
 ];
 
 function OurWorksDetail() {

@@ -16,7 +16,7 @@
   padding: 3rem 5rem;
   display: flex;
   flex-direction: column; /* Align content vertically */
-  justify-content: space-between; /* Space out elements vertically */
+  justify-content: flex-start; /* Keep contact content compact */
 }
 
 .footer-right-header {
@@ -67,6 +67,10 @@
 
 .copyEmailIMG{
   cursor: pointer;
+}
+
+.email {
+  margin: 2.5rem 0 0;
 }
 
 .email a{
@@ -421,10 +425,13 @@ pointer-events: auto;
     font-size: 20px; /* Adjust font sizes */
   }
 
+  .email {
+    margin: 1.5rem 0 0;
+  }
+
   .email a{
     font-size: 24px;
     padding: 0rem 2rem;
-    margin: auto;
   }
 
   .copy-email{
